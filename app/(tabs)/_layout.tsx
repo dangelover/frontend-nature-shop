@@ -1,4 +1,5 @@
 import { Ionicons } from "@expo/vector-icons";
+import colors from "@/theme/colors.json";
 import { Tabs } from "expo-router";
 import * as SecureStore from "expo-secure-store";
 import { useEffect, useState } from "react";
@@ -19,7 +20,7 @@ export default function TabsLayout() {
     <Tabs
       screenOptions={{
         headerShown: false,
-        tabBarActiveTintColor: "#16a34a", // verde
+        tabBarActiveTintColor: colors.primary[500],
         tabBarInactiveTintColor: "gray",
         tabBarShowLabel: true,
       }}

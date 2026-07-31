@@ -1,4 +1,5 @@
 import { Picker } from "@react-native-picker/picker";
+import colors from "@/theme/colors.json";
 import { router } from "expo-router";
 import { Eye, EyeOff, Sprout } from "lucide-react-native";
 import { useState } from "react";
@@ -81,13 +82,13 @@ export default function RegisterScreen() {
       >
         <View className="flex-1 bg-white px-8 justify-center">
           <View className="flex-row items-center justify-center mb-8">
-            <View className="flex-1 h-px bg-green-600" />
+            <View className="flex-1 h-px bg-primary-500" />
 
-            <View className="mx-4 w-24 h-24 rounded-full border border-green-600 items-center justify-center">
-              <Sprout size={40} color="#16a34a" />
+            <View className="mx-4 w-24 h-24 rounded-full border border-primary-500 items-center justify-center">
+              <Sprout size={40} color={colors.primary[500]} />
             </View>
 
-            <View className="flex-1 h-px bg-green-600" />
+            <View className="flex-1 h-px bg-primary-500" />
           </View>
           <Input label="Nombre" value={nombre} onChangeText={setNombre} />
           <View className="flex-row mb-6 items-end">
@@ -157,7 +158,7 @@ export default function RegisterScreen() {
           <Pressable
             onPress={onRegister}
             disabled={loading}
-            className="bg-green-800 py-4 rounded-lg items-center shadow-md"
+            className="bg-primary-500 py-4 rounded-lg items-center shadow-md"
           >
             <Text className="text-white font-semibold text-lg">
               {loading ? "Registrando..." : "Registrarse"}
@@ -166,7 +167,7 @@ export default function RegisterScreen() {
           <View className="mt-6 flex-row justify-center">
             <Text className="text-zinc-500">Ya tienes una cuenta? </Text>
             <Pressable onPress={() => router.push("/auth/login")}>
-              <Text className="font-semibold text-zinc-800">INGRESAR</Text>
+              <Text className="font-semibold text-primary-500">INGRESAR</Text>
             </Pressable>
           </View>
         </View>

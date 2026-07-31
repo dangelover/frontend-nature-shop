@@ -1,3 +1,4 @@
+import colors from "@/theme/colors.json";
 import { router } from "expo-router";
 import * as SecureStore from "expo-secure-store";
 import { Eye, EyeOff, Sprout } from "lucide-react-native";
@@ -61,24 +62,24 @@ export default function LoginScreen() {
                 height: 78,
                 borderRadius: 999,
                 borderWidth: 1,
-                borderColor: "#A5D6A7",
-                backgroundColor: "#E8F5E9",
+                borderColor: colors.primary[200],
+                backgroundColor: colors.primary[50],
                 alignItems: "center",
                 justifyContent: "center",
               }}
             >
-              <Sprout size={34} color="#2E7D32" />
+              <Sprout size={34} color={colors.primary[500]} />
             </View>
 
             <View className="flex-row items-center mt-5">
-              <View className="h-[1px] flex-1 bg-green-200" />
+              <View className="h-[1px] flex-1 bg-primary-200" />
               <View className="w-4" />
-              <View className="h-[1px] flex-1 bg-green-200" />
+              <View className="h-[1px] flex-1 bg-primary-200" />
             </View>
           </View>
 
           {/* TITULO */}
-          <Text style={{ color: "#2E7D32" }} className="text-3xl font-bold">
+          <Text className="text-3xl font-bold text-primary-500">
             Hola !
           </Text>
 
@@ -157,7 +158,7 @@ export default function LoginScreen() {
               disabled={loading}
               className="mt-8 py-4 rounded-2xl items-center"
               style={{
-                backgroundColor: loading ? "#9CA3AF" : "#2E7D32",
+                backgroundColor: loading ? "#9CA3AF" : colors.primary[500],
               }}
             >
               <Text className="text-white font-bold text-lg">

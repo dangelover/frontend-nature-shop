@@ -74,7 +74,7 @@ export default function ProfileScreen() {
         contentContainerStyle={{ paddingBottom: 30 }}
       >
         {/* TITULO */}
-        <Text className="text-center text-4xl font-bold text-[#a56a4f]">
+        <Text className="text-center text-4xl font-bold text-primary-500">
           {profile?.rol ?? "Usuario"}
         </Text>
 
@@ -179,7 +179,7 @@ export default function ProfileScreen() {
           }
           disabled={isEditing && !isDirty}
           className={`py-4 rounded-xl items-center ${
-            isEditing && !isDirty ? "bg-zinc-400" : "bg-green-600"
+            isEditing && !isDirty ? "bg-zinc-400" : "bg-primary-500"
           }`}
         >
           <Text className="text-white font-bold">
